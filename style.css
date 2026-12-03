@@ -44,10 +44,6 @@ nav a span { font-weight: 400; }
   background: radial-gradient(ellipse at 83% 60%, #193b61, transparent 58%), var(--navy);
 }
 .hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
-  align-items: center;
-  gap: 2rem;
   padding-block: clamp(3rem, 7vw, 6rem);
 }
 .affiliation { font-size: .95rem; color: #dae7f5; }
@@ -55,15 +51,6 @@ nav a span { font-weight: 400; }
 .affiliation span { max-width: 39rem; font-size: .875rem; }
 h1 { margin-top: 1.6rem; font: 650 clamp(1.9rem, 5vw, 3.6rem)/1.24 var(--serif); }
 h1 span { display: block; margin-top: .45rem; font-size: .66em; font-weight: 400; color: #e1ecf7; }
-.hero-logo {
-  display: block;
-  justify-self: center;
-  width: min(100%, 25rem);
-  height: auto;
-  aspect-ratio: 5 / 2;
-  object-fit: cover;
-  background: white;
-}
 
 .section { padding-block: clamp(2.65rem, 6vw, 4.5rem); }
 .section-tint { background: var(--tint); }
@@ -89,6 +76,5 @@ h2 span { margin-top: .3rem; font-size: 1.1rem; }
 @media (max-width: 42rem) {
   .wrap { width: calc(100% - 2rem); }
   .header-inner { align-items: flex-start; gap: .75rem; }
-  .hero-inner, .detail { grid-template-columns: 1fr; }
-  .hero-logo { justify-self: start; }
+  .detail { grid-template-columns: 1fr; }
 }
